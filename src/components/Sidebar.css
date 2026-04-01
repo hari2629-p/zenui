@@ -1,0 +1,49 @@
+.zen-sidebar {
+  --background: #0d1b1a; /* Dark emerald black */
+}
+
+/* Force container background for Ionic Menu */
+ion-menu::part(container) {
+  background: #0d1b1a;
+  border-right: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.zen-menu-list {
+  background: transparent;
+  padding-top: 20px;
+}
+
+.zen-menu-item {
+  --background: transparent;
+  --color: rgba(255, 255, 255, 0.7);
+  --padding-start: 24px;
+  --inner-padding-end: 16px;
+  --min-height: 50px;
+  margin-bottom: 4px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  border-radius: 8px;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.zen-menu-item:hover, .zen-menu-item.selected {
+  --background: rgba(16, 185, 129, 0.15);
+  --color: #ffffff;
+  --box-shadow: inset 4px 0 0 #10b981;
+}
+
+.zen-icon {
+  color: inherit;
+  font-size: 20px;
+  margin-right: 12px;
+}
+
+.zen-label {
+  font-size: 1rem;
+  letter-spacing: 0.3px;
+}
+
+.sidebar-header {
+  height: 60px;
+}
